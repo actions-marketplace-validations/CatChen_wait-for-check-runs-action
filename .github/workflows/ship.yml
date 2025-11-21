@@ -74,7 +74,7 @@ jobs:
     outputs:
       skipped: ${{ steps.ship.outputs.skipped }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.0
 
       - uses: actions/create-github-app-token@v1
         id: get-github-app-token
@@ -108,7 +108,7 @@ jobs:
     outputs:
       skipped: ${{ steps.ship.outputs.skipped }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.0
 
       - uses: actions/create-github-app-token@v1
         id: get-github-app-token
